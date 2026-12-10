@@ -1,0 +1,1502 @@
+{
+  "hw3": {
+    "1": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 1,
+          "stack_label": "python",
+          "vacancy_count": 4507,
+          "salary_count": 1806,
+          "median_net_rub": 150000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "postgresql",
+          "vacancy_count": 1813,
+          "salary_count": 738,
+          "median_net_rub": 174000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "git",
+          "vacancy_count": 1350,
+          "salary_count": 655,
+          "median_net_rub": 150000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "sql",
+          "vacancy_count": 1348,
+          "salary_count": 578,
+          "median_net_rub": 150000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "linux",
+          "vacancy_count": 1091,
+          "salary_count": 441,
+          "median_net_rub": 130000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "docker",
+          "vacancy_count": 1029,
+          "salary_count": 414,
+          "median_net_rub": 174000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "django framework",
+          "vacancy_count": 936,
+          "salary_count": 418,
+          "median_net_rub": 150000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "fastapi",
+          "vacancy_count": 601,
+          "salary_count": 234,
+          "median_net_rub": 175000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "redis",
+          "vacancy_count": 584,
+          "salary_count": 321,
+          "median_net_rub": 174000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "javascript",
+          "vacancy_count": 518,
+          "salary_count": 279,
+          "median_net_rub": 120000.0,
+          "median_threshold": 5
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 1,
+          "stack_label": "руководство командой разработчиков",
+          "vacancy_count": 17,
+          "salary_count": 8,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "cassandra",
+          "vacancy_count": 21,
+          "salary_count": 9,
+          "median_net_rub": 420000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "bottle",
+          "vacancy_count": 18,
+          "salary_count": 11,
+          "median_net_rub": 375000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "zeromq",
+          "vacancy_count": 11,
+          "salary_count": 11,
+          "median_net_rub": 375000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "leaflet",
+          "vacancy_count": 8,
+          "salary_count": 8,
+          "median_net_rub": 354625.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "geoserver",
+          "vacancy_count": 9,
+          "salary_count": 7,
+          "median_net_rub": 354625.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "blockchain",
+          "vacancy_count": 18,
+          "salary_count": 12,
+          "median_net_rub": 350000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "kvm",
+          "vacancy_count": 16,
+          "salary_count": 5,
+          "median_net_rub": 344000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "управление командой",
+          "vacancy_count": 41,
+          "salary_count": 14,
+          "median_net_rub": 334500.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "asyncio",
+          "vacancy_count": 145,
+          "salary_count": 60,
+          "median_net_rub": 329250.0,
+          "median_threshold": 5
+        }
+      ]
+    },
+    "2": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 2,
+          "stack_label": "postgresql + python",
+          "vacancy_count": 1758,
+          "salary_count": 707,
+          "median_net_rub": 175000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "python + sql",
+          "vacancy_count": 1314,
+          "salary_count": 562,
+          "median_net_rub": 150000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "git + python",
+          "vacancy_count": 1301,
+          "salary_count": 632,
+          "median_net_rub": 150000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "linux + python",
+          "vacancy_count": 1056,
+          "salary_count": 432,
+          "median_net_rub": 130000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "docker + python",
+          "vacancy_count": 973,
+          "salary_count": 399,
+          "median_net_rub": 175000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "django framework + python",
+          "vacancy_count": 900,
+          "salary_count": 402,
+          "median_net_rub": 150000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "git + postgresql",
+          "vacancy_count": 635,
+          "salary_count": 311,
+          "median_net_rub": 160000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "docker + postgresql",
+          "vacancy_count": 589,
+          "salary_count": 264,
+          "median_net_rub": 180000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "fastapi + python",
+          "vacancy_count": 565,
+          "salary_count": 218,
+          "median_net_rub": 175000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "postgresql + sql",
+          "vacancy_count": 565,
+          "salary_count": 271,
+          "median_net_rub": 174000.0,
+          "median_threshold": 5
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 2,
+          "stack_label": "python + руководство командой разработчиков",
+          "vacancy_count": 10,
+          "salary_count": 8,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "django framework + управление командой",
+          "vacancy_count": 13,
+          "salary_count": 7,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "руководство командой разработчиков + управление командой",
+          "vacancy_count": 8,
+          "salary_count": 7,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "django framework + руководство командой разработчиков",
+          "vacancy_count": 7,
+          "salary_count": 6,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "postgresql + руководство командой разработчиков",
+          "vacancy_count": 8,
+          "salary_count": 5,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "aiohttp + rabbitmq",
+          "vacancy_count": 35,
+          "salary_count": 15,
+          "median_net_rub": 420000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "aiohttp + redis",
+          "vacancy_count": 41,
+          "salary_count": 13,
+          "median_net_rub": 420000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "cassandra + kafka",
+          "vacancy_count": 19,
+          "salary_count": 9,
+          "median_net_rub": 420000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "cassandra + postgresql",
+          "vacancy_count": 21,
+          "salary_count": 9,
+          "median_net_rub": 420000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "cassandra + python",
+          "vacancy_count": 21,
+          "salary_count": 9,
+          "median_net_rub": 420000.0,
+          "median_threshold": 5
+        }
+      ]
+    },
+    "3": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 3,
+          "stack_label": "git + postgresql + python",
+          "vacancy_count": 612,
+          "salary_count": 295,
+          "median_net_rub": 160950.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "docker + postgresql + python",
+          "vacancy_count": 562,
+          "salary_count": 252,
+          "median_net_rub": 180000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + sql",
+          "vacancy_count": 553,
+          "salary_count": 262,
+          "median_net_rub": 172000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + postgresql + python",
+          "vacancy_count": 519,
+          "salary_count": 224,
+          "median_net_rub": 157500.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "git + linux + python",
+          "vacancy_count": 489,
+          "salary_count": 229,
+          "median_net_rub": 140000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "git + python + sql",
+          "vacancy_count": 453,
+          "salary_count": 225,
+          "median_net_rub": 152250.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "docker + git + python",
+          "vacancy_count": 415,
+          "salary_count": 206,
+          "median_net_rub": 165700.8,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "linux + postgresql + python",
+          "vacancy_count": 369,
+          "salary_count": 137,
+          "median_net_rub": 152250.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + redis",
+          "vacancy_count": 360,
+          "salary_count": 177,
+          "median_net_rub": 200000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + git + python",
+          "vacancy_count": 345,
+          "salary_count": 175,
+          "median_net_rub": 125000.0,
+          "median_threshold": 5
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 3,
+          "stack_label": "asyncio + django + fastapi",
+          "vacancy_count": 9,
+          "salary_count": 5,
+          "median_net_rub": 450000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + управление командой",
+          "vacancy_count": 24,
+          "salary_count": 7,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "python + руководство командой разработчиков + управление командой",
+          "vacancy_count": 8,
+          "salary_count": 7,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + postgresql + управление командой",
+          "vacancy_count": 8,
+          "salary_count": 6,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + python + руководство командой разработчиков",
+          "vacancy_count": 7,
+          "salary_count": 6,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + postgresql + руководство командой разработчиков",
+          "vacancy_count": 6,
+          "salary_count": 5,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + python + управление командой",
+          "vacancy_count": 11,
+          "salary_count": 5,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + руководство командой разработчиков + управление командой",
+          "vacancy_count": 5,
+          "salary_count": 5,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + руководство командой разработчиков",
+          "vacancy_count": 7,
+          "salary_count": 5,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + руководство командой разработчиков + управление командой",
+          "vacancy_count": 6,
+          "salary_count": 5,
+          "median_net_rub": 425000.0,
+          "median_threshold": 5
+        }
+      ]
+    }
+  },
+  "hw3_assignment30": {
+    "1": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 1,
+          "stack_label": "python",
+          "vacancy_count": 4507,
+          "salary_count": 1806,
+          "median_net_rub": 150000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "postgresql",
+          "vacancy_count": 1813,
+          "salary_count": 738,
+          "median_net_rub": 174000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "git",
+          "vacancy_count": 1350,
+          "salary_count": 655,
+          "median_net_rub": 150000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "sql",
+          "vacancy_count": 1348,
+          "salary_count": 578,
+          "median_net_rub": 150000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "linux",
+          "vacancy_count": 1091,
+          "salary_count": 441,
+          "median_net_rub": 130000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "docker",
+          "vacancy_count": 1029,
+          "salary_count": 414,
+          "median_net_rub": 174000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "django framework",
+          "vacancy_count": 936,
+          "salary_count": 418,
+          "median_net_rub": 150000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "fastapi",
+          "vacancy_count": 601,
+          "salary_count": 234,
+          "median_net_rub": 175000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "redis",
+          "vacancy_count": 584,
+          "salary_count": 321,
+          "median_net_rub": 174000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "javascript",
+          "vacancy_count": 518,
+          "salary_count": 279,
+          "median_net_rub": 120000.0,
+          "median_threshold": 30
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 1,
+          "stack_label": "asyncio",
+          "vacancy_count": 145,
+          "salary_count": 60,
+          "median_net_rub": 329250.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "clickhouse",
+          "vacancy_count": 206,
+          "salary_count": 67,
+          "median_net_rub": 259000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "kafka",
+          "vacancy_count": 261,
+          "salary_count": 74,
+          "median_net_rub": 254500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "aiohttp",
+          "vacancy_count": 118,
+          "salary_count": 45,
+          "median_net_rub": 237750.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "big data",
+          "vacancy_count": 55,
+          "salary_count": 32,
+          "median_net_rub": 218875.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "unit testing",
+          "vacancy_count": 103,
+          "salary_count": 54,
+          "median_net_rub": 216500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "etl",
+          "vacancy_count": 152,
+          "salary_count": 33,
+          "median_net_rub": 216500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "rabbitmq",
+          "vacancy_count": 385,
+          "salary_count": 165,
+          "median_net_rub": 200000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "kubernetes",
+          "vacancy_count": 282,
+          "salary_count": 69,
+          "median_net_rub": 199500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "nosql",
+          "vacancy_count": 124,
+          "salary_count": 52,
+          "median_net_rub": 199500.0,
+          "median_threshold": 30
+        }
+      ]
+    },
+    "2": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 2,
+          "stack_label": "postgresql + python",
+          "vacancy_count": 1758,
+          "salary_count": 707,
+          "median_net_rub": 175000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "python + sql",
+          "vacancy_count": 1314,
+          "salary_count": 562,
+          "median_net_rub": 150000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "git + python",
+          "vacancy_count": 1301,
+          "salary_count": 632,
+          "median_net_rub": 150000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "linux + python",
+          "vacancy_count": 1056,
+          "salary_count": 432,
+          "median_net_rub": 130000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "docker + python",
+          "vacancy_count": 973,
+          "salary_count": 399,
+          "median_net_rub": 175000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "django framework + python",
+          "vacancy_count": 900,
+          "salary_count": 402,
+          "median_net_rub": 150000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "git + postgresql",
+          "vacancy_count": 635,
+          "salary_count": 311,
+          "median_net_rub": 160000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "docker + postgresql",
+          "vacancy_count": 589,
+          "salary_count": 264,
+          "median_net_rub": 180000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "fastapi + python",
+          "vacancy_count": 565,
+          "salary_count": 218,
+          "median_net_rub": 175000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "postgresql + sql",
+          "vacancy_count": 565,
+          "salary_count": 271,
+          "median_net_rub": 174000.0,
+          "median_threshold": 30
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + postgresql",
+          "vacancy_count": 74,
+          "salary_count": 43,
+          "median_net_rub": 350000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + python",
+          "vacancy_count": 140,
+          "salary_count": 59,
+          "median_net_rub": 340000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "fastapi + rabbitmq",
+          "vacancy_count": 89,
+          "salary_count": 37,
+          "median_net_rub": 260000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "clickhouse + python",
+          "vacancy_count": 204,
+          "salary_count": 67,
+          "median_net_rub": 259000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "kafka + postgresql",
+          "vacancy_count": 188,
+          "salary_count": 59,
+          "median_net_rub": 259000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "clickhouse + postgresql",
+          "vacancy_count": 149,
+          "salary_count": 55,
+          "median_net_rub": 259000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "kafka + python",
+          "vacancy_count": 251,
+          "salary_count": 70,
+          "median_net_rub": 254500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "kafka + sql",
+          "vacancy_count": 85,
+          "salary_count": 32,
+          "median_net_rub": 254500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "docker + kafka",
+          "vacancy_count": 122,
+          "salary_count": 35,
+          "median_net_rub": 250000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "aiohttp + python",
+          "vacancy_count": 113,
+          "salary_count": 45,
+          "median_net_rub": 237750.0,
+          "median_threshold": 30
+        }
+      ]
+    },
+    "3": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 3,
+          "stack_label": "git + postgresql + python",
+          "vacancy_count": 612,
+          "salary_count": 295,
+          "median_net_rub": 160950.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "docker + postgresql + python",
+          "vacancy_count": 562,
+          "salary_count": 252,
+          "median_net_rub": 180000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + sql",
+          "vacancy_count": 553,
+          "salary_count": 262,
+          "median_net_rub": 172000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + postgresql + python",
+          "vacancy_count": 519,
+          "salary_count": 224,
+          "median_net_rub": 157500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "git + linux + python",
+          "vacancy_count": 489,
+          "salary_count": 229,
+          "median_net_rub": 140000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "git + python + sql",
+          "vacancy_count": 453,
+          "salary_count": 225,
+          "median_net_rub": 152250.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "docker + git + python",
+          "vacancy_count": 415,
+          "salary_count": 206,
+          "median_net_rub": 165700.8,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "linux + postgresql + python",
+          "vacancy_count": 369,
+          "salary_count": 137,
+          "median_net_rub": 152250.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + redis",
+          "vacancy_count": 360,
+          "salary_count": 177,
+          "median_net_rub": 200000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + git + python",
+          "vacancy_count": 345,
+          "salary_count": 175,
+          "median_net_rub": 125000.0,
+          "median_threshold": 30
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 3,
+          "stack_label": "asyncio + postgresql + python",
+          "vacancy_count": 73,
+          "salary_count": 43,
+          "median_net_rub": 350000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "fastapi + python + rabbitmq",
+          "vacancy_count": 85,
+          "salary_count": 36,
+          "median_net_rub": 267500.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "clickhouse + postgresql + python",
+          "vacancy_count": 148,
+          "salary_count": 55,
+          "median_net_rub": 259000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "kafka + postgresql + python",
+          "vacancy_count": 181,
+          "salary_count": 55,
+          "median_net_rub": 259000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "kafka + python + sql",
+          "vacancy_count": 84,
+          "salary_count": 31,
+          "median_net_rub": 259000.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "fastapi + python + redis",
+          "vacancy_count": 112,
+          "salary_count": 44,
+          "median_net_rub": 248551.19999999998,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "docker + kafka + python",
+          "vacancy_count": 115,
+          "salary_count": 32,
+          "median_net_rub": 248125.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + postgresql + python",
+          "vacancy_count": 72,
+          "salary_count": 31,
+          "median_net_rub": 237750.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "git + python + unit testing",
+          "vacancy_count": 65,
+          "salary_count": 31,
+          "median_net_rub": 237750.0,
+          "median_threshold": 30
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "flask + postgresql + redis",
+          "vacancy_count": 68,
+          "salary_count": 30,
+          "median_net_rub": 225000.0,
+          "median_threshold": 30
+        }
+      ]
+    }
+  },
+  "threshold10": {
+    "1": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 1,
+          "stack_label": "python",
+          "vacancy_count": 4507,
+          "salary_count": 1806,
+          "median_net_rub": 150000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "postgresql",
+          "vacancy_count": 1813,
+          "salary_count": 738,
+          "median_net_rub": 174000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "git",
+          "vacancy_count": 1350,
+          "salary_count": 655,
+          "median_net_rub": 150000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "sql",
+          "vacancy_count": 1348,
+          "salary_count": 578,
+          "median_net_rub": 150000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "linux",
+          "vacancy_count": 1091,
+          "salary_count": 441,
+          "median_net_rub": 130000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "docker",
+          "vacancy_count": 1029,
+          "salary_count": 414,
+          "median_net_rub": 174000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "django framework",
+          "vacancy_count": 936,
+          "salary_count": 418,
+          "median_net_rub": 150000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "fastapi",
+          "vacancy_count": 601,
+          "salary_count": 234,
+          "median_net_rub": 175000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "redis",
+          "vacancy_count": 584,
+          "salary_count": 321,
+          "median_net_rub": 174000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "javascript",
+          "vacancy_count": 518,
+          "salary_count": 279,
+          "median_net_rub": 120000.0,
+          "median_threshold": 10
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 1,
+          "stack_label": "bottle",
+          "vacancy_count": 18,
+          "salary_count": 11,
+          "median_net_rub": 375000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "zeromq",
+          "vacancy_count": 11,
+          "salary_count": 11,
+          "median_net_rub": 375000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "blockchain",
+          "vacancy_count": 18,
+          "salary_count": 12,
+          "median_net_rub": 350000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "управление командой",
+          "vacancy_count": 41,
+          "salary_count": 14,
+          "median_net_rub": 334500.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "asyncio",
+          "vacancy_count": 145,
+          "salary_count": 60,
+          "median_net_rub": 329250.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "reactjs",
+          "vacancy_count": 17,
+          "salary_count": 13,
+          "median_net_rub": 300000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "solidity",
+          "vacancy_count": 16,
+          "salary_count": 10,
+          "median_net_rub": 290000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "greenplum",
+          "vacancy_count": 63,
+          "salary_count": 10,
+          "median_net_rub": 285000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "clickhouse",
+          "vacancy_count": 206,
+          "salary_count": 67,
+          "median_net_rub": 259000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 1,
+          "stack_label": "dwh",
+          "vacancy_count": 90,
+          "salary_count": 27,
+          "median_net_rub": 259000.0,
+          "median_threshold": 10
+        }
+      ]
+    },
+    "2": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 2,
+          "stack_label": "postgresql + python",
+          "vacancy_count": 1758,
+          "salary_count": 707,
+          "median_net_rub": 175000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "python + sql",
+          "vacancy_count": 1314,
+          "salary_count": 562,
+          "median_net_rub": 150000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "git + python",
+          "vacancy_count": 1301,
+          "salary_count": 632,
+          "median_net_rub": 150000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "linux + python",
+          "vacancy_count": 1056,
+          "salary_count": 432,
+          "median_net_rub": 130000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "docker + python",
+          "vacancy_count": 973,
+          "salary_count": 399,
+          "median_net_rub": 175000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "django framework + python",
+          "vacancy_count": 900,
+          "salary_count": 402,
+          "median_net_rub": 150000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "git + postgresql",
+          "vacancy_count": 635,
+          "salary_count": 311,
+          "median_net_rub": 160000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "docker + postgresql",
+          "vacancy_count": 589,
+          "salary_count": 264,
+          "median_net_rub": 180000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "fastapi + python",
+          "vacancy_count": 565,
+          "salary_count": 218,
+          "median_net_rub": 175000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "postgresql + sql",
+          "vacancy_count": 565,
+          "salary_count": 271,
+          "median_net_rub": 174000.0,
+          "median_threshold": 10
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 2,
+          "stack_label": "aiohttp + rabbitmq",
+          "vacancy_count": 35,
+          "salary_count": 15,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "aiohttp + redis",
+          "vacancy_count": 41,
+          "salary_count": 13,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + rabbitmq",
+          "vacancy_count": 40,
+          "salary_count": 18,
+          "median_net_rub": 410000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "aiohttp + kafka",
+          "vacancy_count": 31,
+          "salary_count": 14,
+          "median_net_rub": 382000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + django",
+          "vacancy_count": 25,
+          "salary_count": 11,
+          "median_net_rub": 380000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + redis",
+          "vacancy_count": 43,
+          "salary_count": 26,
+          "median_net_rub": 375000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + clickhouse",
+          "vacancy_count": 36,
+          "salary_count": 15,
+          "median_net_rub": 375000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + bottle",
+          "vacancy_count": 18,
+          "salary_count": 11,
+          "median_net_rub": 375000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "asyncio + zeromq",
+          "vacancy_count": 11,
+          "salary_count": 11,
+          "median_net_rub": 375000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 2,
+          "stack_label": "bottle + clickhouse",
+          "vacancy_count": 18,
+          "salary_count": 11,
+          "median_net_rub": 375000.0,
+          "median_threshold": 10
+        }
+      ]
+    },
+    "3": {
+      "by_vacancy_count": [
+        {
+          "stack_type": 3,
+          "stack_label": "git + postgresql + python",
+          "vacancy_count": 612,
+          "salary_count": 295,
+          "median_net_rub": 160950.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "docker + postgresql + python",
+          "vacancy_count": 562,
+          "salary_count": 252,
+          "median_net_rub": 180000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + sql",
+          "vacancy_count": 553,
+          "salary_count": 262,
+          "median_net_rub": 172000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + postgresql + python",
+          "vacancy_count": 519,
+          "salary_count": 224,
+          "median_net_rub": 157500.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "git + linux + python",
+          "vacancy_count": 489,
+          "salary_count": 229,
+          "median_net_rub": 140000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "git + python + sql",
+          "vacancy_count": 453,
+          "salary_count": 225,
+          "median_net_rub": 152250.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "docker + git + python",
+          "vacancy_count": 415,
+          "salary_count": 206,
+          "median_net_rub": 165700.8,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "linux + postgresql + python",
+          "vacancy_count": 369,
+          "salary_count": 137,
+          "median_net_rub": 152250.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "postgresql + python + redis",
+          "vacancy_count": 360,
+          "salary_count": 177,
+          "median_net_rub": 200000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "django framework + git + python",
+          "vacancy_count": 345,
+          "salary_count": 175,
+          "median_net_rub": 125000.0,
+          "median_threshold": 10
+        }
+      ],
+      "by_median_salary": [
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + asyncio + fastapi",
+          "vacancy_count": 21,
+          "salary_count": 15,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + python + rabbitmq",
+          "vacancy_count": 34,
+          "salary_count": 15,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + asyncio + rabbitmq",
+          "vacancy_count": 22,
+          "salary_count": 14,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + fastapi + rabbitmq",
+          "vacancy_count": 21,
+          "salary_count": 13,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + python + redis",
+          "vacancy_count": 40,
+          "salary_count": 13,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + postgresql + redis",
+          "vacancy_count": 33,
+          "salary_count": 12,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "asyncio + fastapi + rabbitmq",
+          "vacancy_count": 19,
+          "salary_count": 12,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "aiohttp + postgresql + rabbitmq",
+          "vacancy_count": 27,
+          "salary_count": 10,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "asyncio + rabbitmq + redis",
+          "vacancy_count": 18,
+          "salary_count": 10,
+          "median_net_rub": 420000.0,
+          "median_threshold": 10
+        },
+        {
+          "stack_type": 3,
+          "stack_label": "asyncio + python + rabbitmq",
+          "vacancy_count": 40,
+          "salary_count": 18,
+          "median_net_rub": 410000.0,
+          "median_threshold": 10
+        }
+      ]
+    }
+  }
+}

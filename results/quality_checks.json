@@ -1,0 +1,20 @@
+{
+  "variant": "Python developer (is_python_developer from Homework 3)",
+  "selected_before_quality": 5608,
+  "silver_rows_after_required_date_and_dedup": 5608,
+  "rows_rejected_by_required_date_rules": 0,
+  "duplicate_ids_removed": 0,
+  "checks": {
+    "required_fields_missing": 0,
+    "unparseable_publication_dates": 0,
+    "future_publication_dates": 0,
+    "skills_parse_failures": 0,
+    "salary_bounds_parse_failures": 0,
+    "salary_outside_10000_2000000_rub": 5,
+    "unknown_salary_currency": 0,
+    "converted_salary_rows_before_range_filter": 2153,
+    "valid_net_salary_rows_after_dedup": 2148,
+    "overall_median_net_rub_after_dedup": 150000.0
+  },
+  "salary_rule": "Mean of available salary bounds; fixed Homework 3 currency rates; progressive annual tax only when gross=true; net salary outside 10,000-2,000,000 RUB is set to null."
+}

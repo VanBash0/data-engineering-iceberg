@@ -1,0 +1,1076 @@
+{
+  "hw3_threshold5_vs_threshold10": {
+    "1": {
+      "same_top10_labels": true,
+      "same_top10_median_labels": false,
+      "same_label_count_changes": [
+        {
+          "stack": "cassandra",
+          "old_vacancy_count": 21,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 420000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "clickhouse",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 206,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 259000.0
+        },
+        {
+          "stack": "dwh",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 90,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 259000.0
+        },
+        {
+          "stack": "geoserver",
+          "old_vacancy_count": 9,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 354625.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "greenplum",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 63,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 285000.0
+        },
+        {
+          "stack": "kvm",
+          "old_vacancy_count": 16,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 344000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "leaflet",
+          "old_vacancy_count": 8,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 354625.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "reactjs",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 17,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 300000.0
+        },
+        {
+          "stack": "solidity",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 16,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 290000.0
+        },
+        {
+          "stack": "руководство командой разработчиков",
+          "old_vacancy_count": 17,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        }
+      ],
+      "old_only": [],
+      "new_only": [],
+      "old_median_only": [
+        "cassandra",
+        "geoserver",
+        "kvm",
+        "leaflet",
+        "руководство командой разработчиков"
+      ],
+      "new_median_only": [
+        "clickhouse",
+        "dwh",
+        "greenplum",
+        "reactjs",
+        "solidity"
+      ]
+    },
+    "2": {
+      "same_top10_labels": true,
+      "same_top10_median_labels": false,
+      "same_label_count_changes": [
+        {
+          "stack": "aiohttp + kafka",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 31,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 382000.0
+        },
+        {
+          "stack": "asyncio + bottle",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "asyncio + clickhouse",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 36,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "asyncio + django",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 25,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 380000.0
+        },
+        {
+          "stack": "asyncio + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 40,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 410000.0
+        },
+        {
+          "stack": "asyncio + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 43,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "asyncio + zeromq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 11,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "bottle + clickhouse",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "cassandra + kafka",
+          "old_vacancy_count": 19,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 420000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "cassandra + postgresql",
+          "old_vacancy_count": 21,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 420000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "cassandra + python",
+          "old_vacancy_count": 21,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 420000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "django framework + руководство командой разработчиков",
+          "old_vacancy_count": 7,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "django framework + управление командой",
+          "old_vacancy_count": 13,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "postgresql + руководство командой разработчиков",
+          "old_vacancy_count": 8,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "python + руководство командой разработчиков",
+          "old_vacancy_count": 10,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "руководство командой разработчиков + управление командой",
+          "old_vacancy_count": 8,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        }
+      ],
+      "old_only": [],
+      "new_only": [],
+      "old_median_only": [
+        "cassandra + kafka",
+        "cassandra + postgresql",
+        "cassandra + python",
+        "django framework + руководство командой разработчиков",
+        "django framework + управление командой",
+        "postgresql + руководство командой разработчиков",
+        "python + руководство командой разработчиков",
+        "руководство командой разработчиков + управление командой"
+      ],
+      "new_median_only": [
+        "aiohttp + kafka",
+        "asyncio + bottle",
+        "asyncio + clickhouse",
+        "asyncio + django",
+        "asyncio + rabbitmq",
+        "asyncio + redis",
+        "asyncio + zeromq",
+        "bottle + clickhouse"
+      ]
+    },
+    "3": {
+      "same_top10_labels": true,
+      "same_top10_median_labels": false,
+      "same_label_count_changes": [
+        {
+          "stack": "aiohttp + asyncio + fastapi",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 21,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + asyncio + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 22,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + fastapi + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 21,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + postgresql + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 27,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + postgresql + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 33,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + python + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 34,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + python + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 40,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "asyncio + django + fastapi",
+          "old_vacancy_count": 9,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 450000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "asyncio + fastapi + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 19,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "asyncio + python + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 40,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 410000.0
+        },
+        {
+          "stack": "asyncio + rabbitmq + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "django framework + postgresql + руководство командой разработчиков",
+          "old_vacancy_count": 6,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "django framework + postgresql + управление командой",
+          "old_vacancy_count": 8,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "django framework + python + руководство командой разработчиков",
+          "old_vacancy_count": 7,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "django framework + python + управление командой",
+          "old_vacancy_count": 11,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "django framework + руководство командой разработчиков + управление командой",
+          "old_vacancy_count": 5,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "postgresql + python + руководство командой разработчиков",
+          "old_vacancy_count": 7,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "postgresql + python + управление командой",
+          "old_vacancy_count": 24,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "postgresql + руководство командой разработчиков + управление командой",
+          "old_vacancy_count": 6,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "python + руководство командой разработчиков + управление командой",
+          "old_vacancy_count": 8,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 425000.0,
+          "new_median_net_rub": null
+        }
+      ],
+      "old_only": [],
+      "new_only": [],
+      "old_median_only": [
+        "asyncio + django + fastapi",
+        "django framework + postgresql + руководство командой разработчиков",
+        "django framework + postgresql + управление командой",
+        "django framework + python + руководство командой разработчиков",
+        "django framework + python + управление командой",
+        "django framework + руководство командой разработчиков + управление командой",
+        "postgresql + python + руководство командой разработчиков",
+        "postgresql + python + управление командой",
+        "postgresql + руководство командой разработчиков + управление командой",
+        "python + руководство командой разработчиков + управление командой"
+      ],
+      "new_median_only": [
+        "aiohttp + asyncio + fastapi",
+        "aiohttp + asyncio + rabbitmq",
+        "aiohttp + fastapi + rabbitmq",
+        "aiohttp + postgresql + rabbitmq",
+        "aiohttp + postgresql + redis",
+        "aiohttp + python + rabbitmq",
+        "aiohttp + python + redis",
+        "asyncio + fastapi + rabbitmq",
+        "asyncio + python + rabbitmq",
+        "asyncio + rabbitmq + redis"
+      ]
+    }
+  },
+  "assignment_threshold30_vs_threshold10": {
+    "1": {
+      "same_top10_labels": true,
+      "same_top10_median_labels": false,
+      "same_label_count_changes": [
+        {
+          "stack": "aiohttp",
+          "old_vacancy_count": 118,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 237750.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "big data",
+          "old_vacancy_count": 55,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 218875.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "blockchain",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 350000.0
+        },
+        {
+          "stack": "bottle",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "dwh",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 90,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 259000.0
+        },
+        {
+          "stack": "etl",
+          "old_vacancy_count": 152,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 216500.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "greenplum",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 63,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 285000.0
+        },
+        {
+          "stack": "kafka",
+          "old_vacancy_count": 261,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 254500.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "kubernetes",
+          "old_vacancy_count": 282,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 199500.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "nosql",
+          "old_vacancy_count": 124,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 199500.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "rabbitmq",
+          "old_vacancy_count": 385,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 200000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "reactjs",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 17,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 300000.0
+        },
+        {
+          "stack": "solidity",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 16,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 290000.0
+        },
+        {
+          "stack": "unit testing",
+          "old_vacancy_count": 103,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 216500.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "zeromq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 11,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "управление командой",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 41,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 334500.0
+        }
+      ],
+      "old_only": [],
+      "new_only": [],
+      "old_median_only": [
+        "aiohttp",
+        "big data",
+        "etl",
+        "kafka",
+        "kubernetes",
+        "nosql",
+        "rabbitmq",
+        "unit testing"
+      ],
+      "new_median_only": [
+        "blockchain",
+        "bottle",
+        "dwh",
+        "greenplum",
+        "reactjs",
+        "solidity",
+        "zeromq",
+        "управление командой"
+      ]
+    },
+    "2": {
+      "same_top10_labels": true,
+      "same_top10_median_labels": false,
+      "same_label_count_changes": [
+        {
+          "stack": "aiohttp + kafka",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 31,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 382000.0
+        },
+        {
+          "stack": "aiohttp + python",
+          "old_vacancy_count": 113,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 237750.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "aiohttp + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 35,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 41,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "asyncio + bottle",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "asyncio + clickhouse",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 36,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "asyncio + django",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 25,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 380000.0
+        },
+        {
+          "stack": "asyncio + postgresql",
+          "old_vacancy_count": 74,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 350000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "asyncio + python",
+          "old_vacancy_count": 140,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 340000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "asyncio + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 40,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 410000.0
+        },
+        {
+          "stack": "asyncio + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 43,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "asyncio + zeromq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 11,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "bottle + clickhouse",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 375000.0
+        },
+        {
+          "stack": "clickhouse + postgresql",
+          "old_vacancy_count": 149,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 259000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "clickhouse + python",
+          "old_vacancy_count": 204,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 259000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "docker + kafka",
+          "old_vacancy_count": 122,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 250000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "fastapi + rabbitmq",
+          "old_vacancy_count": 89,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 260000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "kafka + postgresql",
+          "old_vacancy_count": 188,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 259000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "kafka + python",
+          "old_vacancy_count": 251,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 254500.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "kafka + sql",
+          "old_vacancy_count": 85,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 254500.0,
+          "new_median_net_rub": null
+        }
+      ],
+      "old_only": [],
+      "new_only": [],
+      "old_median_only": [
+        "aiohttp + python",
+        "asyncio + postgresql",
+        "asyncio + python",
+        "clickhouse + postgresql",
+        "clickhouse + python",
+        "docker + kafka",
+        "fastapi + rabbitmq",
+        "kafka + postgresql",
+        "kafka + python",
+        "kafka + sql"
+      ],
+      "new_median_only": [
+        "aiohttp + kafka",
+        "aiohttp + rabbitmq",
+        "aiohttp + redis",
+        "asyncio + bottle",
+        "asyncio + clickhouse",
+        "asyncio + django",
+        "asyncio + rabbitmq",
+        "asyncio + redis",
+        "asyncio + zeromq",
+        "bottle + clickhouse"
+      ]
+    },
+    "3": {
+      "same_top10_labels": true,
+      "same_top10_median_labels": false,
+      "same_label_count_changes": [
+        {
+          "stack": "aiohttp + asyncio + fastapi",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 21,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + asyncio + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 22,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + fastapi + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 21,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + postgresql + python",
+          "old_vacancy_count": 72,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 237750.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "aiohttp + postgresql + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 27,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + postgresql + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 33,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + python + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 34,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "aiohttp + python + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 40,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "asyncio + fastapi + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 19,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "asyncio + postgresql + python",
+          "old_vacancy_count": 73,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 350000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "asyncio + python + rabbitmq",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 40,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 410000.0
+        },
+        {
+          "stack": "asyncio + rabbitmq + redis",
+          "old_vacancy_count": null,
+          "new_vacancy_count": 18,
+          "old_median_net_rub": null,
+          "new_median_net_rub": 420000.0
+        },
+        {
+          "stack": "clickhouse + postgresql + python",
+          "old_vacancy_count": 148,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 259000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "docker + kafka + python",
+          "old_vacancy_count": 115,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 248125.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "fastapi + python + rabbitmq",
+          "old_vacancy_count": 85,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 267500.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "fastapi + python + redis",
+          "old_vacancy_count": 112,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 248551.19999999998,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "flask + postgresql + redis",
+          "old_vacancy_count": 68,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 225000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "git + python + unit testing",
+          "old_vacancy_count": 65,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 237750.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "kafka + postgresql + python",
+          "old_vacancy_count": 181,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 259000.0,
+          "new_median_net_rub": null
+        },
+        {
+          "stack": "kafka + python + sql",
+          "old_vacancy_count": 84,
+          "new_vacancy_count": null,
+          "old_median_net_rub": 259000.0,
+          "new_median_net_rub": null
+        }
+      ],
+      "old_only": [],
+      "new_only": [],
+      "old_median_only": [
+        "aiohttp + postgresql + python",
+        "asyncio + postgresql + python",
+        "clickhouse + postgresql + python",
+        "docker + kafka + python",
+        "fastapi + python + rabbitmq",
+        "fastapi + python + redis",
+        "flask + postgresql + redis",
+        "git + python + unit testing",
+        "kafka + postgresql + python",
+        "kafka + python + sql"
+      ],
+      "new_median_only": [
+        "aiohttp + asyncio + fastapi",
+        "aiohttp + asyncio + rabbitmq",
+        "aiohttp + fastapi + rabbitmq",
+        "aiohttp + postgresql + rabbitmq",
+        "aiohttp + postgresql + redis",
+        "aiohttp + python + rabbitmq",
+        "aiohttp + python + redis",
+        "asyncio + fastapi + rabbitmq",
+        "asyncio + python + rabbitmq",
+        "asyncio + rabbitmq + redis"
+      ]
+    }
+  },
+  "reported_hw3_frequency_top10": {
+    "2": {
+      "matches_exactly": true,
+      "actual": [
+        [
+          "postgresql + python",
+          1758
+        ],
+        [
+          "python + sql",
+          1314
+        ],
+        [
+          "git + python",
+          1301
+        ],
+        [
+          "linux + python",
+          1056
+        ],
+        [
+          "docker + python",
+          973
+        ],
+        [
+          "django framework + python",
+          900
+        ],
+        [
+          "git + postgresql",
+          635
+        ],
+        [
+          "docker + postgresql",
+          589
+        ],
+        [
+          "fastapi + python",
+          565
+        ],
+        [
+          "postgresql + sql",
+          565
+        ]
+      ],
+      "reported": [
+        [
+          "postgresql + python",
+          1758
+        ],
+        [
+          "python + sql",
+          1314
+        ],
+        [
+          "git + python",
+          1301
+        ],
+        [
+          "linux + python",
+          1056
+        ],
+        [
+          "docker + python",
+          973
+        ],
+        [
+          "django framework + python",
+          900
+        ],
+        [
+          "git + postgresql",
+          635
+        ],
+        [
+          "docker + postgresql",
+          589
+        ],
+        [
+          "fastapi + python",
+          565
+        ],
+        [
+          "postgresql + sql",
+          565
+        ]
+      ],
+      "differences": []
+    },
+    "3": {
+      "matches_exactly": true,
+      "actual": [
+        [
+          "git + postgresql + python",
+          612
+        ],
+        [
+          "docker + postgresql + python",
+          562
+        ],
+        [
+          "postgresql + python + sql",
+          553
+        ],
+        [
+          "django framework + postgresql + python",
+          519
+        ],
+        [
+          "git + linux + python",
+          489
+        ],
+        [
+          "git + python + sql",
+          453
+        ],
+        [
+          "docker + git + python",
+          415
+        ],
+        [
+          "linux + postgresql + python",
+          369
+        ],
+        [
+          "postgresql + python + redis",
+          360
+        ],
+        [
+          "django framework + git + python",
+          345
+        ]
+      ],
+      "reported": [
+        [
+          "git + postgresql + python",
+          612
+        ],
+        [
+          "docker + postgresql + python",
+          562
+        ],
+        [
+          "postgresql + python + sql",
+          553
+        ],
+        [
+          "django framework + postgresql + python",
+          519
+        ],
+        [
+          "git + linux + python",
+          489
+        ],
+        [
+          "git + python + sql",
+          453
+        ],
+        [
+          "docker + git + python",
+          415
+        ],
+        [
+          "linux + postgresql + python",
+          369
+        ],
+        [
+          "postgresql + python + redis",
+          360
+        ],
+        [
+          "django framework + git + python",
+          345
+        ]
+      ],
+      "differences": []
+    },
+    "1": {
+      "status": "No single-skill top-10 was included in the supplied Homework 3 report."
+    }
+  },
+  "note": "The Homework 4 text says the prior threshold was 30, while the supplied Homework 3 report/code uses 5. The hw3 tag reproduces the supplied report; hw3_assignment30 preserves the stated baseline; threshold10 is the new version."
+}
